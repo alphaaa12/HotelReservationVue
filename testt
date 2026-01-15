@@ -1,0 +1,33 @@
+<!--
+Project: Hotel Reservation (Vue 3 + Vite)
+Files included below. Copy each section into its own file in a Vite Vue project.
+Instructions:
+1. npm init vite@latest hotel-vue -- --template vue
+2. cd hotel-vue
+3. npm install
+4. Replace /src files with the ones below.
+5. npm run dev
+-->
+
+// src/main.js
+
+
+// src/router/index.js
+
+// src/App.vue
+
+
+// src/components/SiteHeader.vue
+
+// src/components/SiteFooter.vue
+
+
+// src/views/Home.vue
+
+
+// src/views/Register.vue
+// src/views/Login.vue
+
+
+// src/views/Reservation.vue
+// src/assets/styles.css
